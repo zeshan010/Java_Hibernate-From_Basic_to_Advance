@@ -8,7 +8,7 @@ This repository contains small, independent web projects developed while learnin
 | No.| Project              | Description                             |
 |----|----------------------|-----------------------------------------|
 | 01 | Hibernate Basics     | Introduction to Hibernate configuration |
-| 02 | CRUD Operations      | Create, Read, Update and Delete         |
+| 02 | CRUD Operations      | Create, Read, Update, Delete, Find      |
 | 03 | Hibernate Mapping    | Entity mapping concepts                 |
 | 04 | One-to-One Mapping   | One-to-One relationship                 |
 | 05 | One-to-Many Mapping  | One-to-Many relationship                |
